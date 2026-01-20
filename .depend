@@ -1,48 +1,48 @@
-ast.cmo :
-ast.cmx :
-checkScope.cmo : \
-    ast.cmo \
-    checkScope.cmi
-checkScope.cmx : \
-    ast.cmx \
-    checkScope.cmi
-checkScope.cmi : \
-    ast.cmo
-checkTypes.cmo : \
-    ast.cmo \
-    checkTypes.cmi
-checkTypes.cmx : \
-    ast.cmx \
-    checkTypes.cmi
-checkTypes.cmi : \
-    ast.cmo
-lexer.cmo : \
-    parser.cmi
-lexer.cmx : \
-    parser.cmx
-main.cmo : \
-    parser.cmi \
-    lexer.cmo \
-    checkTypes.cmi \
-    checkScope.cmi
-main.cmx : \
-    parser.cmx \
-    lexer.cmx \
-    checkTypes.cmx \
-    checkScope.cmx
-parser.cmo : \
-    ast.cmo \
-    parser.cmi
-parser.cmx : \
-    ast.cmx \
-    parser.cmi
-parser.cmi : \
-    ast.cmo
-printAST.cmo : \
-    parser.cmi \
-    lexer.cmo \
-    ast.cmo
-printAST.cmx : \
-    parser.cmx \
-    lexer.cmx \
-    ast.cmx
+obj/ast.cmo :
+obj/ast.cmx :
+obj/checkScope.cmo : \
+    obj/ast.cmo \
+    obj/checkScope.cmi
+obj/checkScope.cmx : \
+    obj/ast.cmx \
+    obj/checkScope.cmi
+obj/checkScope.cmi : \
+    obj/ast.cmo
+obj/checkTypes.cmo : \
+    obj/ast.cmo \
+    obj/checkTypes.cmi
+obj/checkTypes.cmx : \
+    obj/ast.cmx \
+    obj/checkTypes.cmi
+obj/checkTypes.cmi : \
+    obj/ast.cmo
+obj/lexer.cmo : \
+    obj/parser.cmi
+obj/lexer.cmx : \
+    obj/parser.cmx
+obj/main.cmo : \
+    obj/parser.cmi \
+    obj/lexer.cmo \
+    obj/checkTypes.cmi \
+    obj/checkScope.cmi
+obj/main.cmx : \
+    obj/parser.cmx \
+    obj/lexer.cmx \
+    obj/checkTypes.cmx \
+    obj/checkScope.cmx
+obj/parser.cmo : \
+    obj/ast.cmo \
+    obj/parser.cmi
+obj/parser.cmx : \
+    obj/ast.cmx \
+    obj/parser.cmi
+obj/parser.cmi : \
+    obj/ast.cmo
+printobj/AST.cmo : \
+    obj/parser.cmi \
+    obj/lexer.cmo \
+    obj/ast.cmo
+printobj/AST.cmx : \
+    obj/parser.cmx \
+    obj/lexer.cmx \
+    obj/ast.cmx
