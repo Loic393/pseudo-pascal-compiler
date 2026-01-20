@@ -1,0 +1,48 @@
+ast.cmo :
+ast.cmx :
+checkScope.cmo : \
+    ast.cmo \
+    checkScope.cmi
+checkScope.cmx : \
+    ast.cmx \
+    checkScope.cmi
+checkScope.cmi : \
+    ast.cmo
+checkTypes.cmo : \
+    ast.cmo \
+    checkTypes.cmi
+checkTypes.cmx : \
+    ast.cmx \
+    checkTypes.cmi
+checkTypes.cmi : \
+    ast.cmo
+lexer.cmo : \
+    parser.cmi
+lexer.cmx : \
+    parser.cmx
+main.cmo : \
+    parser.cmi \
+    lexer.cmo \
+    checkTypes.cmi \
+    checkScope.cmi
+main.cmx : \
+    parser.cmx \
+    lexer.cmx \
+    checkTypes.cmx \
+    checkScope.cmx
+parser.cmo : \
+    ast.cmo \
+    parser.cmi
+parser.cmx : \
+    ast.cmx \
+    parser.cmi
+parser.cmi : \
+    ast.cmo
+printAST.cmo : \
+    parser.cmi \
+    lexer.cmo \
+    ast.cmo
+printAST.cmx : \
+    parser.cmx \
+    lexer.cmx \
+    ast.cmx
