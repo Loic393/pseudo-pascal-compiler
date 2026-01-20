@@ -2,13 +2,15 @@
 
 ## Description
 
-L'objectif du projet est de créer un début de compilateur pseudo-Pascal. Le programme doit être capable de :
-- Vérifier si le code d'un fichier est en pseudo-Pascal correct ; et indiquer les endroits où il y a d'éventuelles erreurs de synthaxe.
-- Vérifier si les variables sont bien définies avant d'être utilisées.
-- Visualiser un programme sous forme d'arbre synthaxique.
+L'objectif du projet est d'implémenter les vérifications qu'un compilateur effectue lors de son utilisation.  
+Le programme doit être capable de :
+- Vérifier si le code d'un fichier est écrit en pseudo-Pascal correct ; et indiquer l'emplacement d'éventuelles *erreurs de syntaxe*.
+- Vérifier si les variables d'un programme sont *bien définies* avant d'être utilisées.
+- Vérifier si toutes les expressions présentes sont bien du *type* attendu.
+- Visualiser un programme sous forme d'*arbre syntaxique*.
 
-Des fichiers tests contenant des exemples de code pseudo-Pascal, corrects ou incorrects, sont disponibles dans le dossier **__test\_files__**.
-Retrouvez plus de détails et d'explications dans le **[rapport](pres/Rapport_ASCO_REGNIER_LOIC.pdf)** situé dans le dossier **__pres__**.
+Des fichiers tests contenant des exemples de code pseudo-Pascal, corrects ou incorrects, sont disponibles dans le dossier ***test\_files***.  
+Retrouvez plus de détails et d'explications dans le **[rapport](pres/rapport_ASCO.pdf)** situé dans le dossier ***pres***.
 
 ## Languages et Outils
 
@@ -22,7 +24,8 @@ $ make
 Type "make lexpar" first.
 Then "make main" or "make printAST".
 ```
-L'exécutable __main__ permet de réaliser les 2 premières fonctionnalités, __printAST__ permet d'afficher l'arbre synthaxique.
+L'exécutable *main* permet de vérifier les erreurs de *syntaxe*, de *scope* et de *type*.  
+L'exécutable *printAST* permet d'afficher l'*arbre syntaxique*.
 
 ```
 $ ./bin/main test_files/OK/a.p
