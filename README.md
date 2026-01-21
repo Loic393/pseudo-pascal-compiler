@@ -65,5 +65,5 @@ NB: L'AST ne peut être pas être réalisé s'il y a une erreur dans le programm
 
 ## Auteur et Date
 
-Initiallement développé en 2023, transféré depuis GitLab.
+Initiallement développé en 2023, transféré depuis GitLab.  
 Auteur : Loïc Régnier
