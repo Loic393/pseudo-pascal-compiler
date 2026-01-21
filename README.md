@@ -61,4 +61,9 @@ Program(
 ```
 On peut fournir plusieurs fichiers à la fois : ```$ ./bin/main test_files/KO/*```
 
-NB: L'AST ne peut être pas être réalisé s'il y a une erreur dans le programme
+NB: L'AST ne peut être pas être réalisé s'il y a une erreur dans le programme.
+
+## Auteur et Date
+
+Initiallement développé en 2023, transféré depuis GitLab.
+Auteur : Loïc Régnier
